@@ -1,7 +1,7 @@
 # Chingu Cohorts Voyage 4 - Geckos 22
 
 ## Team members:
-* Simon
+* Simon (PM)
 * Saria
 * Johnathan
 
