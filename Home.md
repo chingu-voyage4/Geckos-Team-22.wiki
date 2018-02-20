@@ -1,8 +1,8 @@
 # Chingu Cohorts Voyage 4 - Geckos 22
 
 ## Team members:
-* Simon (PM)
-* Saria
-* Johnathan
+* Simon (PM) - @Skidragon
+* Saria - @RiRiOG
+* Johnathan - @jonager
 
 ## Product to Clone: https://trello.com/
