@@ -9,3 +9,7 @@
 - [BEM Guide](http://getbem.com/introduction/)  //To help with CSS/SASS
 
 I would recommend just studying the coding standards 10-25 minutes per day. Don't be too fixated on it just learn the main coding standards which is in the wiki and then you can always refactor your code later in the project with the AirBNB guide.
+
+# Agile
+
+https://www.youtube.com/watch?v=tKSUokG3Y0w  //How to make user stories
