@@ -1,0 +1,11 @@
+# VS Code
+- ESLint //To help point out errors for coding standards
+- Git Lens //To help manage the git history
+- Beautify //So that you can spend less time formatting your code to look neat
+
+# Coding Standards
+- [AirBNB JS standards](https://github.com/airbnb/javascript)
+- [AirBNB CSS/SASS standards](https://github.com/airbnb/css)
+- [BEM Guide](http://getbem.com/introduction/)  //To help with CSS/SASS
+
+I would recommend just studying the coding standards 10-25 minutes per day. Don't be too fixated on it just learn the main coding standards which is in the wiki and then you can always refactor your code later in the project with the AirBNB guide.
