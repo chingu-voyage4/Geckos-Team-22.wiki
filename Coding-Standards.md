@@ -29,16 +29,25 @@ In addition to these values, We'll also follow the specific Coding Standard foun
 Below are the coding standards that we agree to follow throughout our entire codebase.
 
 ## HTML
-1) Large sections are separated with a comment formatted like this: \<!--SECTION NAME, BUILT BY NAME-->
+1) Large sections are separated with a comment formatted like this: 
 
-2) Small chunks of code within sections are separated with a comment formatted like this: \<!--short name-->
+\<!--SECTION NAME, BUILT BY NAME-->
+***
 
-3) Id names are simple and short. Long id names are formatted like this: \<div id="long-id-name"></div>
+2) Small chunks of code within sections are separated with a comment formatted like this: 
+
+\<!--short name-->
+***
+
+3) Id names are simple and short. Long id names are formatted like this: 
+
+\<div id="long-id-name"></div>
+***
 
 4) Class names are simple and short. Long class names are formatted like this: 
 
 \<div class="long-class-name"></div>
-
+***
 
 5) All styles must be in the CSS file. No inline styles or <style> tag in the HTML file
 6) All JS must be in the JS file. No scripts in the HTML file
