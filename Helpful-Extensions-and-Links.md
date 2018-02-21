@@ -13,3 +13,4 @@ I would recommend just studying the coding standards 10-25 minutes per day. Don'
 # Agile
 
 https://www.youtube.com/watch?v=tKSUokG3Y0w  //How to make user stories
+https://www.youtube.com/watch?v=LGeDZmrWwsw
