@@ -4,5 +4,6 @@
 * Simon (PM) - @Skidragon
 * Saria - @RiRiOG
 * Johnathan - @jonager
+* Charles - @Charlie
 
 ## Product to Clone: https://trello.com/
